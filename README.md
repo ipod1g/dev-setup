@@ -129,6 +129,10 @@ Add `--profile "<profile-name>"` to the `code` command for a named profile. The 
 
 Editor keybindings are deliberately reviewed manually because they can run arbitrary commands. Edit shared files under `home/.chezmoitemplates/` and package/extension lists under `home/.chezmoidata/`. Review `git diff`, then commit and push. Avoid broad `chezmoi add ~/.codex` or `chezmoi add ~/.t3` commands.
 
+## Remote T3 Code from a phone or Mac
+
+Follow the [unattended Windows and WSL 2 guide](docs/t3-remote-wsl.md) to set up T3 Connect, start Ubuntu before Windows sign-in and verify access after a reboot or office move.
+
 ## Match the MacBook
 
 The MacBook is user-confirmed as **Apple M1 (Apple Silicon), macOS 27.0.1**, using **Fish**. T3 runs locally on the Mac and also connects to the Windows/WSL environment. Keep `configureT3 = true` on both the Mac and the WSL host; each has its own T3 state and provider logins. See [the MacBook setup guide](docs/macbook-setup.md) for this arrangement.
